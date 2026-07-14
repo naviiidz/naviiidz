@@ -15,7 +15,7 @@ Feel free to explore my repositories and research projects below.
 * 🌊 **Marine Robotics:** Hydrodynamic-aware simulation, current-aware path planning, and environmental sampling using unmanned surface vehicles
 * 🧠 **Artificial Intelligence:** Machine learning, deep learning, computer vision, and multimodal data analysis
 * 🔬 **Biomedical Imaging:** Ultrasound signal analysis and AI-assisted micro- and nanoplastic detection
-* 🏠 **Portfolio Website:** [nz-works](https://your-domain-here.com)
+* 🏠 **Portfolio Website:** [nz-works]([https://your-domain-here.com](https://naviiidz.github.io/nz-works/))
 
 ---
 
