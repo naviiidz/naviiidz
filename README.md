@@ -2,7 +2,7 @@
 
 I am a Ph.D. Candidate in Mechanical Engineering at Toronto Metropolitan University, specializing in **robotics, artificial intelligence, and machine learning**.
 
-My research focuses on developing intelligent robotic systems, physics-based simulation frameworks, autonomous navigation methods, and AI-driven sensing and analysis tools. I am particularly interested in connecting advanced computational methods with practical applications in marine robotics, environmental monitoring, and biomedical imaging.
+My research focuses on developing intelligent robotic systems, physics-based simulation frameworks, autonomous navigation methods, and AI-driven sensing and analysis tools.
 
 Feel free to explore my repositories and research projects below.
 
